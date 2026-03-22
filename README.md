@@ -1,6 +1,9 @@
 # 💫 About Me:
 Hi, I'm Ananya Singh, a Computer Science student passionate about full-stack web development and problem solving through Data Structures & Algorithms. I enjoy building scalable web applications using the MERN stack and modern web technologies, focusing on clean architecture and user-friendly design. I am continuously improving my coding skills, exploring new technologies, and aiming to build impactful software solutions while growing as a developer. 🚀<br>Languages           : Python, C, C++, Java, JavaScript  <br>Technologies        : HTML, CSS, MERN Stack, Laravel, REST APIs  <br>Frameworks/Concepts : MVC Architecture  <br>Tools/Platforms     : Git, GitHub, VS Code, XAMPP  <br>Soft Skills         : Leadership, Communication, Decision Making, Adaptability, Punctuality  
 
+## 🌐 Portfolio:
+[![Visit Portfolio](https://img.shields.io/badge/Visit%20My%20Portfolio-4CAF50?style=for-the-badge&logo=vercel&logoColor=white)](https://ananyaportfolio-eta.vercel.app/)
+
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ananyasingh11/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ananyasingh11157@gmail.com) 
